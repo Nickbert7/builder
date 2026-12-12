@@ -10,12 +10,12 @@
 #
 # Set custom upgrade url
 #
-fw_setenv upgrade 'https://github.com/OpenIPC/builder/releases/download/latest/ak3918ev300l_lite_appix-sc03w-nor.tgz'
+fw_setenv upgrade 'https://github.com/OpenIPC/builder/releases/download/latest/ak3918ev300l_lite_arcctv-f9-nor.tgz'
 #
 #
 # Set wlan device and credentials if need
 #
-fw_setenv wlandev atbm603x-ak3918ev300l-appix-sc03w
+fw_setenv wlandev aic8800-arcctv-f9
 #fw_setenv wlanssid Router
 #fw_setenv wlanpass 12345678
 #
