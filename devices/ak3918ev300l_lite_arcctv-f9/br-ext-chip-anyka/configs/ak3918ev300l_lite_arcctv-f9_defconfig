@@ -21,7 +21,7 @@ BR2_LINUX_KERNEL_CUSTOM_CONFIG_FILE="$(EXTERNAL_VENDOR)/board/$(OPENIPC_SOC_FAMI
 # The generic EV300L kernel with this camera's device tree: two SC1346 behind
 # one MIPI switch, the switch select on GPIO 17 and PWM0 on pad 16
 # (OpenIPC/linux#305, OpenIPC/majestic#380).
-BR2_LINUX_KERNEL_CONFIG_FRAGMENT_FILES="$(EXTERNAL_VENDOR)/board/$(OPENIPC_SOC_FAMILY)/ak3918ev300l-appix-sc03w.config"
+BR2_LINUX_KERNEL_CONFIG_FRAGMENT_FILES="$(EXTERNAL_VENDOR)/board/$(OPENIPC_SOC_FAMILY)/ak3918ev300l-arcctv-f9.config"
 # The uImage is the zImage with the board's DTB appended
 # (CONFIG_ARM_APPENDED_DTB), built by the kernel itself as on hisilicon.
 BR2_LINUX_KERNEL_UIMAGE=y
