@@ -18,6 +18,7 @@ _(based on Buildroot)_
 Amcrest IP4M-1026E       S3L          OV4689    -                NOR_32M   testing, video-ok, ircut-ok, day/night-ok
 anbiux A8B-3MP           XM530AI      SC3335    ATBM603X_USB     NOR_8M    in progress
 Anjoy MC-L12D2           SSC377D      IMX335    -                NOR_16M   testing, video-ok, zoom/focus-ok (pelco-xm ttyS2), af-pending (OpenIPC/majestic#373)
+Anjoy MC-L18             SSC30KQ      GC5603    -                NOR_16M   video-ok, no ir-cut or lamp (starlight, fixed lens) (OpenIPC/firmware#3210)
 Anxinshi ASRIH698T       HI3516DV100  IMX291    -                NOR_8M    video-ok, pan/tilt-ok (pelco-d UART1), zoom/focus-no
 Aoni EP01J05             T31L         ?         RTL8188FU_USB    NOR_16M   new
 APPIX SC03-W             AK3918EV300L SC1346x2  ATBM603X_USB     NOR_8M    testing, video-ok (lower lens; upper not streamed), pan/tilt-ok (gpiostep), day/night-ok, ir-ok, wifi-ok (OpenIPC/majestic#380)
@@ -59,9 +60,13 @@ Jooan A6M-U vB           T23N         SC1A4T    ATBM6012B_USB    NOR_8M    **INI
 Jooan Q3R-U              T23N         SC1346    ATBM6012B_USB    NOR_8M    **INIT** - in progress
 JVS INGT10 GQS60EP       T10A         OV9750    -                NOR_8M    done
 Lenovo Snowman 1080P     HI3518EV200  SC2035    RTL8188EUS_USB   NOR_16M   in progress, LightSensor-no
+LookCam V3089-V2         AK3918EV200  JXH63P    RTL8188FU_USB    NOR_8M    testing, video-ok, wifi-ok, softap-ok, irled-ok, day/night-ok, audio-ok, battery-ok (also NOR_16M ultimate)
 LSC 3215672              T23N         SC2331    ATBM6012B_USB    NOR_8M    **INIT** - progress
 Meari Speed 6S           SSC333       JXF37     RTL8188FU_USB    NOR_16M   video-yes, wifi-yes, motors-no
+Mercury MS200C           SSC325       GC2053    RTL8188FU_USB    NOR_16M   done
 Misecu XM-63-AI-50W      XM550        SC5332    ATBM603X_USB     NOR_8M    testing, video-ok, wifi-ok (several-day owner test), ircut-ok, irled-ok, day/night-ok (exposure), speaker-ok, mic-ok
+Movols MO-805P           T40N         GC4653    -                NOR_8M    in progress, if NAND replaced to NOR
+Movols MO-805P           T40N         GC4653    -                NAND      in progress
 Night Owl WCM-PWNVR20W-BU HI3518EV200  SC2135    RTL8188EUS_USB   NOR_8M    testing, video-ok, wifi-ok (several-day owner test), ircut-ok, irled-ok, audio-ok, lightsensor-ok
 OpenIPC AIO Mario        SSC338Q      IMX335    RTL8812AU_USB    NOR_16M   done
 OpenIPC AIO Thinker      SSC338Q      IMX335                     NOR_16M   done
@@ -141,6 +146,7 @@ ZTE K545                 T31X         SC4336    ATBM6012B_USB    NOR_16M   done
 XM IPG-G3-WR             GK7202V300   JXH63     ATBM60321S_USB   NOR_8M    done
 XM G2-WR-V (TFT robot)   GK7201V300   JXH63P    SSV6020_SDIO     NOR_8M    in progress, untested on hardware: LCD via openipc-spilcd, pan/tilt and IR-cut via mx2208a (motors)
 XM IPC-RM1-BLK7202V3     GK7202V300   SC223A    SV6115C/8188EUS  NOR_8M    video-yes, wifi-yes (ssv6x5x#1), pan/tilt-yes, ir+audio untested
+XM X2-WQ-BL              XM530V200    ?         SSV6355_USB      NOR_8M    new, sensor not named by the stock firmware (autodetected), untested on hardware
 ```
 
 
