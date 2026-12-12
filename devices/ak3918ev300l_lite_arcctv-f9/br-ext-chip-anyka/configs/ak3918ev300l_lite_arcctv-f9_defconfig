@@ -66,10 +66,12 @@ BR2_PACKAGE_LIBCURL_OPENIPC_CURL=y
 # BR2_PACKAGE_LIBCURL_OPENIPC_EXTRA_PROTOCOLS_FEATURES is not set
 BR2_PACKAGE_LIBEVENT_OPENIPC=y
 BR2_PACKAGE_LIBOGG_OPENIPC=y
-# Wi-Fi: an AltoBeam ATBM603x on USB, as the stock firmware's
-# atbm603x_wifi_usb.ko drives it. The generic image's other USB Wi-Fi drivers
-# are left out.
-BR2_PACKAGE_ATBM603X_COMB_OPENIPC=y
+# Wi-Fi: AIC8800D80 USB (VID a69c, PID 8d80/8d81).
+# Stock firmware uses aic8800_fdrv.ko and aic_load_fw.ko.
+# Firmware variant: 8800d80_u02.
+# BR2_PACKAGE_ATBM603X_COMB_OPENIPC is not set
+BR2_PACKAGE_AIC8800_OPENIPC=y
+BR2_PACKAGE_AIC8800_OPENIPC_D80=y
 BR2_PACKAGE_MAJESTIC=y
 # The motor driver for majestic (ptz.actuator gpiostep), which also turns on
 # the WebUI's pan/tilt controls.
