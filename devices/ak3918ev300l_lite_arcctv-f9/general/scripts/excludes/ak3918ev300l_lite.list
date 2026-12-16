@@ -1,2 +1,6 @@
-# Nothing to drop: the defconfig already leaves out the generic image's other
-# USB Wi-Fi drivers and their firmware.
+# ARCCTV F9 - remove unused sensor tuning files
+# Hardware: 2x SC1346
+# Keep isp_sc1346_mipi_0.conf and isp_sc1346_mipi_1.conf
+
+/etc/sensor/isp_sc2331_mipi_0.conf
+/etc/sensor/isp_sc2336_mipi_0.conf
