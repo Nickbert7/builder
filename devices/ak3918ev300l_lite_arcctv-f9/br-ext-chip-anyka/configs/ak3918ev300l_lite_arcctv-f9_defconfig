@@ -79,7 +79,7 @@ BR2_PACKAGE_MAJESTIC=y
 # The motor driver for majestic (ptz.actuator gpiostep), which also turns on
 # the WebUI's pan/tilt controls.
 BR2_PACKAGE_MAJESTIC_AF=y
-# BR2_PACKAGE_MAJESTIC_WEBUI is not set
+BR2_PACKAGE_MAJESTIC_WEBUI=y
 BR2_PACKAGE_MBEDTLS_OPENIPC=y
 BR2_PACKAGE_OPUS_OPENIPC=y
 BR2_PACKAGE_RESET_BUTTON=y
