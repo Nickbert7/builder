@@ -2,10 +2,12 @@
 #
 # Perform basic settings on a known IP camera
 #
+fw_setenv ptz_control kmotor
+fw_setenv motor_params 'gpio_pin=3,70,75,77,74,76,69,71,-1,-1,-1,-1'
 #
 # Set custom upgrade url
 #
-fw_setenv upgrade 'https://github.com/OpenIPC/builder/releases/download/latest/xm530_lite_misecu-xm-63-ai-50w-nor.tgz'
+fw_setenv upgrade 'https://github.com/OpenIPC/builder/releases/download/latest/xm530_lite_sc5332_atbm603x-nor.tgz'
 #
 # Set wlan device, its PDN gpio and credentials if need
 #
@@ -33,6 +35,8 @@ cli -s .video0.rcMode avbr
 cli -s .video1.enabled true
 cli -s .video1.size 640x360
 cli -s .video1.fps 12
+cli -s .ptz.enabled true
+cli -s .ptz.actuator kmotor
 #
 # The microphone, as the owner tested it in OpenIPC/firmware#2853: Opus at
 # 8000 Hz, volume 85
@@ -55,8 +59,7 @@ cli -s .audio.outputEnabled true
 #
 cli -s .nightMode.irCutPin1 1
 cli -s .nightMode.irCutPin2 2
-cli -s .nightMode.backlightPin 39
-cli -s .nightMode.whiteLightPin 41
+cli -s .nightMode.whiteLightPin 39
 cli -s .nightMode.switchBy exposure
 cli -s .nightMode.autoDayGain 6
 #
