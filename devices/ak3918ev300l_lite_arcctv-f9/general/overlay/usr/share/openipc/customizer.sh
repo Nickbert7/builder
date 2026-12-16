@@ -24,7 +24,7 @@
 # Initialization: /etc/wireless/usb
 #
 fw_setenv wlandev aic8800-arcctv-f9
-
+fw_setenv wlanap auto
 #
 # WLAN credentials
 #
