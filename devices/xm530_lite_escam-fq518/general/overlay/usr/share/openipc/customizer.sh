@@ -7,7 +7,7 @@ fw_setenv motor_params 'gpio_pin=3,70,75,77,74,76,69,71,-1,-1,-1,-1'
 #
 # Set custom upgrade url
 #
-fw_setenv upgrade 'https://github.com/OpenIPC/builder/releases/download/latest/xm530_lite_sc5332_atbm603x-nor.tgz'
+fw_setenv upgrade 'https://github.com/OpenIPC/builder/releases/download/latest/xm530_lite_escam-fq518-nor.tgz'
 #
 # Set wlan device, its PDN gpio and credentials if need
 #
